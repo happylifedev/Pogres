@@ -101,6 +101,5 @@ Now the both - server and store should be connected properly.
 ![Summary checkout](https://github.com/Repith/Repith/blob/main/public/E-commerce/summary.png)
 
 
-## Credits
 
-Special thanks to [CodeWithAntonio](https://github.com/AntonioErdeljac) for this project :star: 
+
